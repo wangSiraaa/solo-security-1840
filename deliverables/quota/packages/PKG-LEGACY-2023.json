@@ -1,0 +1,110 @@
+{
+  "package_id": "PKG-LEGACY-2023",
+  "created_at": "2023-06-01T10:00:00Z",
+  "fragments": [
+    {
+      "fragment_id": "FR-BIO-1",
+      "text": "陈氏小传：少孤，力学，中年掌档，活人无算。",
+      "owner_key_id": "owner-chen"
+    }
+  ],
+  "clauses": [
+    {
+      "clause_id": "C-BIO-V1",
+      "version": 1,
+      "fragment_fingerprints": [
+        "442ef856a832656ff69f72783f33f55acddccf4b6402798a5ad9dfcbf3658591"
+      ],
+      "reader_cap": 2,
+      "valid_from": "2026-01-01T00:00:00Z",
+      "valid_until": "2026-12-31T23:59:59Z",
+      "allowed_purposes": [
+        "academic-study",
+        "exhibition"
+      ],
+      "owner_key_id": "owner-chen",
+      "supersedes": null,
+      "suspended": false
+    }
+  ],
+  "pages": [
+    {
+      "page_id": "P-BIO-A",
+      "title": "小传摘录",
+      "transcriber_key_id": "scribe-wang",
+      "entries": [
+        {
+          "entry_no": 1,
+          "rendered_text": "【小传·甲版】力学中年掌档。",
+          "source_clause_id": "C-BIO-V1",
+          "original_fingerprint": "442ef856a832656ff69f72783f33f55acddccf4b6402798a5ad9dfcbf3658591"
+        }
+      ]
+    }
+  ],
+  "envelopes": {
+    "1-owner-materials": {
+      "schema": "archive-coop-envelope/1",
+      "algorithm": "Ed25519",
+      "key_id": "old-witness-2023",
+      "data": {
+        "package_id": "PKG-LEGACY-2023",
+        "fragments": [
+          {
+            "fragment_id": "FR-BIO-1",
+            "text": "陈氏小传：少孤，力学，中年掌档，活人无算。",
+            "owner_key_id": "owner-chen"
+          }
+        ],
+        "clauses": [
+          {
+            "clause_id": "C-BIO-V1",
+            "version": 1,
+            "fragment_fingerprints": [
+              "442ef856a832656ff69f72783f33f55acddccf4b6402798a5ad9dfcbf3658591"
+            ],
+            "reader_cap": 2,
+            "valid_from": "2026-01-01T00:00:00Z",
+            "valid_until": "2026-12-31T23:59:59Z",
+            "allowed_purposes": [
+              "academic-study",
+              "exhibition"
+            ],
+            "owner_key_id": "owner-chen",
+            "supersedes": null,
+            "suspended": false
+          }
+        ]
+      },
+      "signature_b64": "BX4q5ItOz8fO+A0khkybPlEUpiR2+xVY8O05dkCQo4FeAmgKnIwjdS/ryk71mJvCaS4qRJG5R0Z4KVfkynnuCQ=="
+    },
+    "2-transcription": {
+      "schema": "archive-coop-envelope/1",
+      "algorithm": "Ed25519",
+      "key_id": "old-witness-2023",
+      "data": {
+        "package_id": "PKG-LEGACY-2023",
+        "pages": [
+          {
+            "page_id": "P-BIO-A",
+            "title": "小传摘录",
+            "transcriber_key_id": "scribe-wang",
+            "entries": [
+              {
+                "entry_no": 1,
+                "rendered_text": "【小传·甲版】力学中年掌档。",
+                "source_clause_id": "C-BIO-V1",
+                "original_fingerprint": "442ef856a832656ff69f72783f33f55acddccf4b6402798a5ad9dfcbf3658591"
+              }
+            ]
+          }
+        ]
+      },
+      "signature_b64": "/dG/YwY30fO53ZaL0hSP2Rp4FMeQIL5p+dabW0Bdy5tR/ZlBncv8phGZdrcI+zR/FNqnG+eMxXlLnvzQmjKvAg=="
+    }
+  },
+  "sealing_order": [
+    "1-owner-materials",
+    "2-transcription"
+  ]
+}

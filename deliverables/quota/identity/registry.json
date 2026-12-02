@@ -1,0 +1,132 @@
+{
+  "schema": "excerpt-license-envelope/2",
+  "algorithm": "Ed25519",
+  "key_id": "governance-center",
+  "data": {
+    "issued_at": "2026-03-01T09:00:00Z",
+    "links": [
+      {
+        "private_id": "PRIV-JIAYI",
+        "branch_id": "dongcheng",
+        "local_reader_id": "reader-jia",
+        "note": "甲，东城馆本地号"
+      },
+      {
+        "private_id": "PRIV-JIAYI",
+        "branch_id": "xicheng",
+        "local_reader_id": "reader-yi",
+        "note": "乙，西城馆本地号，与甲同人"
+      },
+      {
+        "private_id": "PRIV-BING",
+        "branch_id": "dongcheng",
+        "local_reader_id": "reader-bing",
+        "note": "丙，另一位读者"
+      },
+      {
+        "private_id": "PRIV-DING",
+        "branch_id": "xicheng",
+        "local_reader_id": "reader-ding",
+        "note": "丁，并发读者"
+      },
+      {
+        "private_id": "PRIV-WU",
+        "branch_id": "dongcheng",
+        "local_reader_id": "reader-wu",
+        "note": "戊，并发读者"
+      },
+      {
+        "private_id": "PRIV-XIN",
+        "branch_id": "xicheng",
+        "local_reader_id": "reader-xin",
+        "note": "新客，断联时到访"
+      },
+      {
+        "private_id": "PRIV-H-G0",
+        "branch_id": "dongcheng",
+        "local_reader_id": "reader-hg0",
+        "note": ""
+      },
+      {
+        "private_id": "PRIV-H-X0",
+        "branch_id": "xicheng",
+        "local_reader_id": "reader-hx0",
+        "note": ""
+      },
+      {
+        "private_id": "PRIV-H-G1",
+        "branch_id": "dongcheng",
+        "local_reader_id": "reader-hg1",
+        "note": ""
+      },
+      {
+        "private_id": "PRIV-H-X1",
+        "branch_id": "xicheng",
+        "local_reader_id": "reader-hx1",
+        "note": ""
+      },
+      {
+        "private_id": "PRIV-H-G2",
+        "branch_id": "dongcheng",
+        "local_reader_id": "reader-hg2",
+        "note": ""
+      },
+      {
+        "private_id": "PRIV-H-X2",
+        "branch_id": "xicheng",
+        "local_reader_id": "reader-hx2",
+        "note": ""
+      },
+      {
+        "private_id": "PRIV-K-G0",
+        "branch_id": "dongcheng",
+        "local_reader_id": "reader-kg0",
+        "note": ""
+      },
+      {
+        "private_id": "PRIV-K-X0",
+        "branch_id": "xicheng",
+        "local_reader_id": "reader-kx0",
+        "note": ""
+      },
+      {
+        "private_id": "PRIV-K-G1",
+        "branch_id": "dongcheng",
+        "local_reader_id": "reader-kg1",
+        "note": ""
+      },
+      {
+        "private_id": "PRIV-K-X1",
+        "branch_id": "xicheng",
+        "local_reader_id": "reader-kx1",
+        "note": ""
+      },
+      {
+        "private_id": "PRIV-K-G2",
+        "branch_id": "dongcheng",
+        "local_reader_id": "reader-kg2",
+        "note": ""
+      },
+      {
+        "private_id": "PRIV-K-X2",
+        "branch_id": "xicheng",
+        "local_reader_id": "reader-kx2",
+        "note": ""
+      },
+      {
+        "private_id": "PRIV-K-G3",
+        "branch_id": "dongcheng",
+        "local_reader_id": "reader-kg3",
+        "note": ""
+      },
+      {
+        "private_id": "PRIV-K-X3",
+        "branch_id": "xicheng",
+        "local_reader_id": "reader-kx3",
+        "note": ""
+      }
+    ]
+  },
+  "signature_b64": "9LtAPmXj7v+3GqNtDtAeHNjh3IVnYL9AK6efD1c/b6Y2HMvMbwZLLlp7SyS4+GI0TS2zQzaSPsuFAVhfoQAcBA==",
+  "signing_role": "coop-governance"
+}

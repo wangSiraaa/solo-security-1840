@@ -1,0 +1,46 @@
+{
+  "schema": "excerpt-license-envelope/2",
+  "algorithm": "Ed25519",
+  "key_id": "governance-center",
+  "data": {
+    "decision": {
+      "status": "ISSUED",
+      "request_id": "REQ-dongcheng-0001",
+      "branch_id": "dongcheng",
+      "private_id": "PRIV-JIAYI",
+      "page_id": "P-BIO-A",
+      "reasons": [],
+      "grants": [
+        {
+          "clause_id": "C-BIO-V1",
+          "private_id": "PRIV-JIAYI",
+          "request_id": "REQ-dongcheng-0001",
+          "branch_id": "dongcheng",
+          "package_id": "PKG-MAIN-2026",
+          "page_id": "P-BIO-A",
+          "entry_no": 1,
+          "original_fingerprint": "442ef856a832656ff69f72783f33f55acddccf4b6402798a5ad9dfcbf3658591",
+          "purpose": "academic-study",
+          "granted_at": "2026-03-01T09:00:00Z",
+          "receipt_id": "RCP-20260301-00001"
+        }
+      ],
+      "decided_at": "2026-03-01T09:00:00Z"
+    },
+    "ledger_snapshot": {
+      "C-BIO-V1": {
+        "clause_id": "C-BIO-V1",
+        "reader_cap": 2,
+        "occupied_count": 2,
+        "remaining": 0,
+        "suspended": false,
+        "occupied_private_ids": [
+          "PRIV-BING",
+          "PRIV-JIAYI"
+        ]
+      }
+    }
+  },
+  "signature_b64": "JmP+HVeUOUnmwWo5NEGRo5JyKiSNqTFkZqo5454u7SeMwY2Md7fv0h2aYzd+BH5vvg0VdufQHyGUJmCu3TvUDQ==",
+  "signing_role": "coop-governance"
+}

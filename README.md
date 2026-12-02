@@ -56,6 +56,22 @@ unzip -q deliverables/bundles/qixia-crosslibrary.zip -d "$tmp"
 python3 "$tmp/qixia-crosslibrary/verify_independent.py" "$tmp/qixia-crosslibrary"
 ```
 
+## 限次引文许可子系统（中心跨馆核准制）
+
+另一类业务在 `cooplib/quota.py`：来源条款带有效期、获准片段与读者人数上限，
+中心按「读者 × 来源条款」原子裁决跨馆申请，同一读者跨馆跨版只计一次，整页
+全有或全无，无权或来迟不占名额；断联只续发能安全确认的老客，回连先对账再
+重放。结论先行：**同一条引文限两人时，第三张摘录回条不能签。**
+
+```bash
+./run_quota.sh          # 47 项业务检查 + 15 项单测 + 19 项独立核验
+make quota              # 同上
+make quota-test         # 只跑单元测试
+python3 deliverables/verify_quota.py   # 仅凭公开信任锚独立复核
+```
+
+说明见 `deliverables/quota/README.md`。
+
 ## 目录边界
 
 ```text

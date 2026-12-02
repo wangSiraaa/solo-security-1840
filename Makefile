@@ -1,6 +1,12 @@
-.PHONY: all demo build online review mutation verify clean
+.PHONY: all demo build online review mutation verify quota quota-test clean
 
 all: demo
+
+quota:
+	./run_quota.sh
+
+quota-test:
+	python3 -m unittest tests.test_quota -v
 
 demo:
 	./run_demo.sh
@@ -24,4 +30,6 @@ verify:
 
 clean:
 	rm -rf cabinet/private/keys cabinet/private/originals cabinet/private/witness-log
+	rm -rf cabinet/quota cabinet/test-quota test_quota.out
 	rm -rf deliverables/bundles/* deliverables/reader-originals/* deliverables/trust/*
+	rm -rf deliverables/quota

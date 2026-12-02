@@ -1,0 +1,52 @@
+{
+  "C-BIO-V1": {
+    "clause_id": "C-BIO-V1",
+    "reader_cap": 2,
+    "occupied_count": 2,
+    "remaining": 0,
+    "suspended": false,
+    "occupied_private_ids": [
+      "PRIV-BING",
+      "PRIV-JIAYI"
+    ]
+  },
+  "C-BIO-V2": {
+    "clause_id": "C-BIO-V2",
+    "reader_cap": 2,
+    "occupied_count": 0,
+    "remaining": 2,
+    "suspended": false,
+    "occupied_private_ids": []
+  },
+  "C-LET-STRICT": {
+    "clause_id": "C-LET-STRICT",
+    "reader_cap": 1,
+    "occupied_count": 1,
+    "remaining": 0,
+    "suspended": true,
+    "occupied_private_ids": [
+      "PRIV-WU"
+    ]
+  },
+  "C-RACE": {
+    "clause_id": "C-RACE",
+    "reader_cap": 1,
+    "occupied_count": 1,
+    "remaining": 0,
+    "suspended": false,
+    "occupied_private_ids": [
+      "PRIV-DING"
+    ]
+  },
+  "C-RACE2": {
+    "clause_id": "C-RACE2",
+    "reader_cap": 2,
+    "occupied_count": 2,
+    "remaining": 0,
+    "suspended": false,
+    "occupied_private_ids": [
+      "PRIV-K-G0",
+      "PRIV-K-X3"
+    ]
+  }
+}

@@ -1,0 +1,362 @@
+{
+  "checks": [
+    {
+      "name": "多源页 P-BIO-MULTI 在封签前即被发现绑定越界",
+      "ok": true,
+      "detail": "发件席封签前发现绑定问题: P-BIO-MULTI#2: 片段不在条款 C-BIO-V1 的获准清单内"
+    },
+    {
+      "name": "剔除越界页后正式包验签通过",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "旧见证 v1 档案包继续验签可用",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "身份对照经治理钥匙封签且可验",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "篡改一页一字且未重签 -> 验签失败",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "旧见证钥匙不得签发新文书",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "甲在东城馆实领小传引文（C-BIO-V1，限两人）",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "领后 C-BIO-V1 占用 1 人",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "乙（与甲同一私有身份）异馆领同源另一排版 -> 签发且不增计",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "乙拿到的是甲既有名额（同一 receipt 复用）",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "丙领到 C-BIO-V1 最后一个名额",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "丁作为第三位独立读者被拒（同一条引文只许两位读者）",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "被拒一页不占任何名额（仍为 2/2）",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "严限条款先被一位读者（戊）实领",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "乙请求新版摘页：单人条款已有人领 -> 拒签",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "丙请求新版摘页：同样拒签",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "乙丙拒签均不增计（C-LET-STRICT 仍 1/1，C-BIO-V1 仍 2/2）",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "乙改用许可外送印用途 -> 拒发",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "甲的实发回条经中心治理钥匙签名可验",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "两馆同来：恰好一馆拿到、一馆被拒",
+      "ok": true,
+      "detail": "winners=['xi_ding']"
+    },
+    {
+      "name": "名额合计不超限（1/1）",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "落选方原因是 CAP_EXHAUSTED 而非别的错误",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "来迟申请记为迟后撤回且未占名额",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "20 次并发冲击已满条款：零超发、占用钉死 1/1",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "cap=2 新条款八人齐发：恰两名不同读者中选、合计 2/2 不超限",
+      "ok": true,
+      "detail": "winners=['PRIV-K-G0', 'PRIV-K-X3']"
+    },
+    {
+      "name": "分馆已与中心失联",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "断联老客乙续发成功（复用既有名额）",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "离线续发零新增占用",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "分馆离线续发凭据由分馆角色钥匙签名可验",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "断联期间用途越界 -> 暂缓而非签发",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "断联新客暂缓（DEFERRED_OFFLINE）",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "暂缓申请全部排队且未占用任何名额",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "回连前东城馆给同一私有身份办异版（仍不增计）",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "回连后缓存已含中心全部实发",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "排队重放：越界用途仍被拒",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "排队新客重放时名额已满 -> 拒签且不占名额",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "回连后同一人再领同源 -> 幂等复用，绝不第二计",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "暂停后新摘录拒发（CLAUSE_SUSPENDED）",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "暂停后旧实发记录保留",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "生疏摘页可列出实际限次来源（两条条款）",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "生疏摘页可回核原版文字与条款覆盖关系",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "同标题页按 page_id 与指纹分别管理，不按标题归并",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "普通读者视图只含本人记录",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "公开台账只有计数，无他人身份字段",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "审核员视角可见全量占用身份",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "条款到期后申请拒发（OUTSIDE_VALIDITY）",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "许可更新/时间推移后，旧实发回条依旧验签可用",
+      "ok": true,
+      "detail": ""
+    }
+  ],
+  "scenarios": {
+    "S1-online-race": {
+      "winner": "xi_ding",
+      "loser": "REQ-dongcheng-0005",
+      "ledger": {
+        "clause_id": "C-RACE",
+        "reader_cap": 1,
+        "occupied_count": 1,
+        "remaining": 0,
+        "suspended": false,
+        "occupied_private_ids": [
+          "PRIV-DING"
+        ]
+      },
+      "late_withdrawn": "REQ-dongcheng-0005"
+    },
+    "S2-offline": {
+      "renewal": {
+        "status": "ISSUED",
+        "request_id": "REQ-xicheng-0020",
+        "branch_id": "xicheng",
+        "private_id": "PRIV-JIAYI",
+        "page_id": "P-BIO-B",
+        "reasons": [
+          "OFFLINE_RENEWAL_REUSED_CONFIRMED_SLOT"
+        ],
+        "grants": [
+          {
+            "clause_id": "C-BIO-V1",
+            "private_id": "PRIV-JIAYI",
+            "request_id": "REQ-dongcheng-0001",
+            "branch_id": "dongcheng",
+            "package_id": "PKG-MAIN-2026",
+            "page_id": "P-BIO-A",
+            "entry_no": 1,
+            "original_fingerprint": "442ef856a832656ff69f72783f33f55acddccf4b6402798a5ad9dfcbf3658591",
+            "purpose": "academic-study",
+            "granted_at": "2026-03-01T09:00:00Z",
+            "receipt_id": "RCP-20260301-00001"
+          }
+        ],
+        "decided_at": "2026-03-01T09:00:00Z"
+      },
+      "new_visitor_held": {
+        "status": "DEFERRED_OFFLINE",
+        "request_id": "REQ-xicheng-0022",
+        "branch_id": "xicheng",
+        "private_id": "PRIV-XIN",
+        "page_id": "P-BIO-A",
+        "reasons": [
+          "NEW_READER_HELD_OFFLINE"
+        ],
+        "grants": [],
+        "decided_at": "2026-03-01T09:00:00Z"
+      },
+      "queue_length": 2
+    },
+    "S3-reconnect": {
+      "reconcile_cache": 6,
+      "replayed": [
+        {
+          "status": "DENIED",
+          "request_id": "REQ-xicheng-0021",
+          "branch_id": "xicheng",
+          "private_id": "PRIV-JIAYI",
+          "page_id": "P-BIO-B",
+          "reasons": [
+            "PURPOSE_NOT_ALLOWED:C-BIO-V1"
+          ],
+          "grants": [],
+          "decided_at": "2026-03-01T09:00:00Z"
+        },
+        {
+          "status": "DENIED",
+          "request_id": "REQ-xicheng-0022",
+          "branch_id": "xicheng",
+          "private_id": "PRIV-XIN",
+          "page_id": "P-BIO-A",
+          "reasons": [
+            "CAP_EXHAUSTED:C-BIO-V1"
+          ],
+          "grants": [],
+          "decided_at": "2026-03-01T09:00:00Z"
+        }
+      ],
+      "idempotent_grant": {
+        "status": "ISSUED",
+        "request_id": "REQ-xicheng-0023",
+        "branch_id": "xicheng",
+        "private_id": "PRIV-JIAYI",
+        "page_id": "P-BIO-A",
+        "reasons": [],
+        "grants": [
+          {
+            "clause_id": "C-BIO-V1",
+            "private_id": "PRIV-JIAYI",
+            "request_id": "REQ-dongcheng-0001",
+            "branch_id": "dongcheng",
+            "package_id": "PKG-MAIN-2026",
+            "page_id": "P-BIO-A",
+            "entry_no": 1,
+            "original_fingerprint": "442ef856a832656ff69f72783f33f55acddccf4b6402798a5ad9dfcbf3658591",
+            "purpose": "academic-study",
+            "granted_at": "2026-03-01T09:00:00Z",
+            "receipt_id": "RCP-20260301-00001"
+          }
+        ],
+        "decided_at": "2026-03-01T09:00:00Z"
+      }
+    },
+    "invariants": {
+      "suspended_clause": "C-LET-STRICT",
+      "trace_pages": [
+        "P-UNFAMILIAR"
+      ],
+      "expired_clause": "C-RACE"
+    }
+  },
+  "summary": {
+    "passed": 47,
+    "total": 47,
+    "business_mode": "central-cross-library-approval"
+  }
+}

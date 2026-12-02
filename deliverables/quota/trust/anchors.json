@@ -1,0 +1,37 @@
+{
+  "branch-dongcheng": {
+    "public_key": "branch-dongcheng.pub.pem",
+    "role": "branch-desk",
+    "legacy_only": false
+  },
+  "branch-xicheng": {
+    "public_key": "branch-xicheng.pub.pem",
+    "role": "branch-desk",
+    "legacy_only": false
+  },
+  "clerk-zhao": {
+    "public_key": "clerk-zhao.pub.pem",
+    "role": "dispatch-clerk",
+    "legacy_only": false
+  },
+  "governance-center": {
+    "public_key": "governance-center.pub.pem",
+    "role": "coop-governance",
+    "legacy_only": false
+  },
+  "old-witness-2023": {
+    "public_key": "old-witness-2023.pub.pem",
+    "role": "legacy-witness-2023",
+    "legacy_only": true
+  },
+  "owner-chen": {
+    "public_key": "owner-chen.pub.pem",
+    "role": "archive-owner",
+    "legacy_only": false
+  },
+  "scribe-wang": {
+    "public_key": "scribe-wang.pub.pem",
+    "role": "transcriber",
+    "legacy_only": false
+  }
+}

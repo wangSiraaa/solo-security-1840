@@ -1,0 +1,414 @@
+{
+  "package_id": "PKG-MAIN-2026",
+  "created_at": "2026-03-01T09:00:00Z",
+  "fragments": [
+    {
+      "fragment_id": "FR-BIO-1",
+      "text": "陈氏小传：少孤，不学，中年掌档，活人无算。",
+      "owner_key_id": "owner-chen"
+    },
+    {
+      "fragment_id": "FR-PREF-1",
+      "text": "序曰：集腋成裘，皆有源流，不可妄署。",
+      "owner_key_id": "owner-chen"
+    },
+    {
+      "fragment_id": "FR-LET-1",
+      "text": "家书摘句：临楮神驰，千万珍重。",
+      "owner_key_id": "owner-chen"
+    }
+  ],
+  "clauses": [
+    {
+      "clause_id": "C-BIO-V1",
+      "version": 1,
+      "fragment_fingerprints": [
+        "442ef856a832656ff69f72783f33f55acddccf4b6402798a5ad9dfcbf3658591"
+      ],
+      "reader_cap": 2,
+      "valid_from": "2026-01-01T00:00:00Z",
+      "valid_until": "2026-12-31T23:59:59Z",
+      "allowed_purposes": [
+        "academic-study",
+        "exhibition"
+      ],
+      "owner_key_id": "owner-chen",
+      "supersedes": null,
+      "suspended": false
+    },
+    {
+      "clause_id": "C-BIO-V2",
+      "version": 2,
+      "fragment_fingerprints": [
+        "442ef856a832656ff69f72783f33f55acddccf4b6402798a5ad9dfcbf3658591",
+        "862c8b507a8e6caa7d89f995a0f4d1504fe7d82e78fb911989dd1ce2a2723d5d"
+      ],
+      "reader_cap": 2,
+      "valid_from": "2026-06-01T00:00:00Z",
+      "valid_until": "2027-12-31T23:59:59Z",
+      "allowed_purposes": [
+        "academic-study",
+        "exhibition"
+      ],
+      "owner_key_id": "owner-chen",
+      "supersedes": "C-BIO-V1",
+      "suspended": false
+    },
+    {
+      "clause_id": "C-LET-STRICT",
+      "version": 1,
+      "fragment_fingerprints": [
+        "11bbe5abea705c74fc8f9b7ee7517c14ab3b132d73a99430e04cb4bb2faaf622"
+      ],
+      "reader_cap": 1,
+      "valid_from": "2026-01-01T00:00:00Z",
+      "valid_until": "2026-12-31T23:59:59Z",
+      "allowed_purposes": [
+        "academic-study"
+      ],
+      "owner_key_id": "owner-chen",
+      "supersedes": null,
+      "suspended": false
+    },
+    {
+      "clause_id": "C-RACE",
+      "version": 1,
+      "fragment_fingerprints": [
+        "862c8b507a8e6caa7d89f995a0f4d1504fe7d82e78fb911989dd1ce2a2723d5d"
+      ],
+      "reader_cap": 1,
+      "valid_from": "2026-01-01T00:00:00Z",
+      "valid_until": "2026-12-31T23:59:59Z",
+      "allowed_purposes": [
+        "academic-study"
+      ],
+      "owner_key_id": "owner-chen",
+      "supersedes": null,
+      "suspended": false
+    }
+  ],
+  "pages": [
+    {
+      "page_id": "P-BIO-A",
+      "title": "小传摘录",
+      "transcriber_key_id": "scribe-wang",
+      "entries": [
+        {
+          "entry_no": 1,
+          "rendered_text": "【小传·甲版】力学中年掌档。",
+          "source_clause_id": "C-BIO-V1",
+          "original_fingerprint": "442ef856a832656ff69f72783f33f55acddccf4b6402798a5ad9dfcbf3658591"
+        }
+      ]
+    },
+    {
+      "page_id": "P-BIO-B",
+      "title": "小传摘录",
+      "transcriber_key_id": "scribe-wang",
+      "entries": [
+        {
+          "entry_no": 1,
+          "rendered_text": "【小传·乙版】掌档以前，力学不辍。",
+          "source_clause_id": "C-BIO-V1",
+          "original_fingerprint": "442ef856a832656ff69f72783f33f55acddccf4b6402798a5ad9dfcbf3658591"
+        }
+      ]
+    },
+    {
+      "page_id": "P-NEW-A",
+      "title": "新版小传摘页",
+      "transcriber_key_id": "scribe-wang",
+      "entries": [
+        {
+          "entry_no": 1,
+          "rendered_text": "【新版·小传】活人无算。",
+          "source_clause_id": "C-LET-STRICT",
+          "original_fingerprint": "11bbe5abea705c74fc8f9b7ee7517c14ab3b132d73a99430e04cb4bb2faaf622"
+        }
+      ]
+    },
+    {
+      "page_id": "P-LET-OLD",
+      "title": "家书旧摘",
+      "transcriber_key_id": "scribe-wang",
+      "entries": [
+        {
+          "entry_no": 1,
+          "rendered_text": "【家书】临楮神驰。",
+          "source_clause_id": "C-LET-STRICT",
+          "original_fingerprint": "11bbe5abea705c74fc8f9b7ee7517c14ab3b132d73a99430e04cb4bb2faaf622"
+        }
+      ]
+    },
+    {
+      "page_id": "P-PREF-RACE",
+      "title": "序文摘页",
+      "transcriber_key_id": "scribe-wang",
+      "entries": [
+        {
+          "entry_no": 1,
+          "rendered_text": "【序文】不可妄署。",
+          "source_clause_id": "C-RACE",
+          "original_fingerprint": "862c8b507a8e6caa7d89f995a0f4d1504fe7d82e78fb911989dd1ce2a2723d5d"
+        }
+      ]
+    },
+    {
+      "page_id": "P-PRINT",
+      "title": "小传摘录",
+      "transcriber_key_id": "scribe-wang",
+      "entries": [
+        {
+          "entry_no": 1,
+          "rendered_text": "【送印版】千万珍重之外，另排小传。",
+          "source_clause_id": "C-BIO-V1",
+          "original_fingerprint": "442ef856a832656ff69f72783f33f55acddccf4b6402798a5ad9dfcbf3658591"
+        }
+      ]
+    },
+    {
+      "page_id": "P-UNFAMILIAR",
+      "title": "异馆生疏摘页",
+      "transcriber_key_id": "scribe-wang",
+      "entries": [
+        {
+          "entry_no": 1,
+          "rendered_text": "【生疏·甲】中年掌档，活人无算。",
+          "source_clause_id": "C-BIO-V1",
+          "original_fingerprint": "442ef856a832656ff69f72783f33f55acddccf4b6402798a5ad9dfcbf3658591"
+        },
+        {
+          "entry_no": 2,
+          "rendered_text": "【生疏·乙】临楮神驰，珍重千万。",
+          "source_clause_id": "C-LET-STRICT",
+          "original_fingerprint": "11bbe5abea705c74fc8f9b7ee7517c14ab3b132d73a99430e04cb4bb2faaf622"
+        }
+      ]
+    }
+  ],
+  "envelopes": {
+    "1-owner-materials": {
+      "schema": "excerpt-license-envelope/2",
+      "algorithm": "Ed25519",
+      "key_id": "owner-chen",
+      "data": {
+        "package_id": "PKG-MAIN-2026",
+        "fragments": [
+          {
+            "fragment_id": "FR-BIO-1",
+            "text": "陈氏小传：少孤，力学，中年掌档，活人无算。",
+            "owner_key_id": "owner-chen"
+          },
+          {
+            "fragment_id": "FR-PREF-1",
+            "text": "序曰：集腋成裘，皆有源流，不可妄署。",
+            "owner_key_id": "owner-chen"
+          },
+          {
+            "fragment_id": "FR-LET-1",
+            "text": "家书摘句：临楮神驰，千万珍重。",
+            "owner_key_id": "owner-chen"
+          }
+        ],
+        "clauses": [
+          {
+            "clause_id": "C-BIO-V1",
+            "version": 1,
+            "fragment_fingerprints": [
+              "442ef856a832656ff69f72783f33f55acddccf4b6402798a5ad9dfcbf3658591"
+            ],
+            "reader_cap": 2,
+            "valid_from": "2026-01-01T00:00:00Z",
+            "valid_until": "2026-12-31T23:59:59Z",
+            "allowed_purposes": [
+              "academic-study",
+              "exhibition"
+            ],
+            "owner_key_id": "owner-chen",
+            "supersedes": null,
+            "suspended": false
+          },
+          {
+            "clause_id": "C-BIO-V2",
+            "version": 2,
+            "fragment_fingerprints": [
+              "442ef856a832656ff69f72783f33f55acddccf4b6402798a5ad9dfcbf3658591",
+              "862c8b507a8e6caa7d89f995a0f4d1504fe7d82e78fb911989dd1ce2a2723d5d"
+            ],
+            "reader_cap": 2,
+            "valid_from": "2026-06-01T00:00:00Z",
+            "valid_until": "2027-12-31T23:59:59Z",
+            "allowed_purposes": [
+              "academic-study",
+              "exhibition"
+            ],
+            "owner_key_id": "owner-chen",
+            "supersedes": "C-BIO-V1",
+            "suspended": false
+          },
+          {
+            "clause_id": "C-LET-STRICT",
+            "version": 1,
+            "fragment_fingerprints": [
+              "11bbe5abea705c74fc8f9b7ee7517c14ab3b132d73a99430e04cb4bb2faaf622"
+            ],
+            "reader_cap": 1,
+            "valid_from": "2026-01-01T00:00:00Z",
+            "valid_until": "2026-12-31T23:59:59Z",
+            "allowed_purposes": [
+              "academic-study"
+            ],
+            "owner_key_id": "owner-chen",
+            "supersedes": null,
+            "suspended": false
+          },
+          {
+            "clause_id": "C-RACE",
+            "version": 1,
+            "fragment_fingerprints": [
+              "862c8b507a8e6caa7d89f995a0f4d1504fe7d82e78fb911989dd1ce2a2723d5d"
+            ],
+            "reader_cap": 1,
+            "valid_from": "2026-01-01T00:00:00Z",
+            "valid_until": "2026-12-31T23:59:59Z",
+            "allowed_purposes": [
+              "academic-study"
+            ],
+            "owner_key_id": "owner-chen",
+            "supersedes": null,
+            "suspended": false
+          }
+        ]
+      },
+      "signature_b64": "gm4h1DDrSTD36Aux62fNnQzibGW19c73ANwBhLHA8L0fsYeWwzxjWck5pOhuuvJLpqQPz++4pDYz6K5ct/U0CA==",
+      "signing_role": "archive-owner"
+    },
+    "2-transcription": {
+      "schema": "excerpt-license-envelope/2",
+      "algorithm": "Ed25519",
+      "key_id": "scribe-wang",
+      "data": {
+        "package_id": "PKG-MAIN-2026",
+        "pages": [
+          {
+            "page_id": "P-BIO-A",
+            "title": "小传摘录",
+            "transcriber_key_id": "scribe-wang",
+            "entries": [
+              {
+                "entry_no": 1,
+                "rendered_text": "【小传·甲版】力学中年掌档。",
+                "source_clause_id": "C-BIO-V1",
+                "original_fingerprint": "442ef856a832656ff69f72783f33f55acddccf4b6402798a5ad9dfcbf3658591"
+              }
+            ]
+          },
+          {
+            "page_id": "P-BIO-B",
+            "title": "小传摘录",
+            "transcriber_key_id": "scribe-wang",
+            "entries": [
+              {
+                "entry_no": 1,
+                "rendered_text": "【小传·乙版】掌档以前，力学不辍。",
+                "source_clause_id": "C-BIO-V1",
+                "original_fingerprint": "442ef856a832656ff69f72783f33f55acddccf4b6402798a5ad9dfcbf3658591"
+              }
+            ]
+          },
+          {
+            "page_id": "P-NEW-A",
+            "title": "新版小传摘页",
+            "transcriber_key_id": "scribe-wang",
+            "entries": [
+              {
+                "entry_no": 1,
+                "rendered_text": "【新版·小传】活人无算。",
+                "source_clause_id": "C-LET-STRICT",
+                "original_fingerprint": "11bbe5abea705c74fc8f9b7ee7517c14ab3b132d73a99430e04cb4bb2faaf622"
+              }
+            ]
+          },
+          {
+            "page_id": "P-LET-OLD",
+            "title": "家书旧摘",
+            "transcriber_key_id": "scribe-wang",
+            "entries": [
+              {
+                "entry_no": 1,
+                "rendered_text": "【家书】临楮神驰。",
+                "source_clause_id": "C-LET-STRICT",
+                "original_fingerprint": "11bbe5abea705c74fc8f9b7ee7517c14ab3b132d73a99430e04cb4bb2faaf622"
+              }
+            ]
+          },
+          {
+            "page_id": "P-PREF-RACE",
+            "title": "序文摘页",
+            "transcriber_key_id": "scribe-wang",
+            "entries": [
+              {
+                "entry_no": 1,
+                "rendered_text": "【序文】不可妄署。",
+                "source_clause_id": "C-RACE",
+                "original_fingerprint": "862c8b507a8e6caa7d89f995a0f4d1504fe7d82e78fb911989dd1ce2a2723d5d"
+              }
+            ]
+          },
+          {
+            "page_id": "P-PRINT",
+            "title": "小传摘录",
+            "transcriber_key_id": "scribe-wang",
+            "entries": [
+              {
+                "entry_no": 1,
+                "rendered_text": "【送印版】千万珍重之外，另排小传。",
+                "source_clause_id": "C-BIO-V1",
+                "original_fingerprint": "442ef856a832656ff69f72783f33f55acddccf4b6402798a5ad9dfcbf3658591"
+              }
+            ]
+          },
+          {
+            "page_id": "P-UNFAMILIAR",
+            "title": "异馆生疏摘页",
+            "transcriber_key_id": "scribe-wang",
+            "entries": [
+              {
+                "entry_no": 1,
+                "rendered_text": "【生疏·甲】中年掌档，活人无算。",
+                "source_clause_id": "C-BIO-V1",
+                "original_fingerprint": "442ef856a832656ff69f72783f33f55acddccf4b6402798a5ad9dfcbf3658591"
+              },
+              {
+                "entry_no": 2,
+                "rendered_text": "【生疏·乙】临楮神驰，珍重千万。",
+                "source_clause_id": "C-LET-STRICT",
+                "original_fingerprint": "11bbe5abea705c74fc8f9b7ee7517c14ab3b132d73a99430e04cb4bb2faaf622"
+              }
+            ]
+          }
+        ]
+      },
+      "signature_b64": "sMYISfinm1Rb19M4/J1eU47HsD5QUQ08PYBlGVYu60AR+Kd9Ys2VStgdBL0I9pdoN508nX704Z3rUrNUPkLLBA==",
+      "signing_role": "transcriber"
+    },
+    "3-clerk-seal": {
+      "schema": "excerpt-license-envelope/2",
+      "algorithm": "Ed25519",
+      "key_id": "clerk-zhao",
+      "data": {
+        "package_id": "PKG-MAIN-2026",
+        "owner_envelope_fp": "7d87a2c879c9d26ca0ef17114f4dd4f4031127e3dc331de3ecd12aaf9176f799",
+        "transcription_envelope_fp": "df4c2f643ece4071f3ef92a6521971f66d90297adf9c2bd53fa9e46c028c9878",
+        "created_at": "2026-03-01T09:00:00Z"
+      },
+      "signature_b64": "mUHoKmAfjCzj/jh/IJd+ZGCD6jPCMwaUSFbxIgzQq6NF/fogtnYtOKMVosvmcPCLAmbw6tF1ZR0KXo/KYgSHDQ==",
+      "signing_role": "dispatch-clerk"
+    }
+  },
+  "sealing_order": [
+    "1-owner-materials",
+    "2-transcription",
+    "3-clerk-seal"
+  ]
+}

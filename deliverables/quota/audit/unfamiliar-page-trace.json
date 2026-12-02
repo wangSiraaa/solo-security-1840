@@ -1,0 +1,26 @@
+{
+  "package_id": "PKG-MAIN-2026",
+  "page_id": "P-UNFAMILIAR",
+  "trace": [
+    {
+      "entry_no": 1,
+      "rendered_text": "【生疏·甲】中年掌档，活人无算。",
+      "rendered_fingerprint": "50f640913a08204c92a1a2c75d9685cfdfd4ae6a6ad6a5606ceaee293fd52caf",
+      "original_fingerprint": "442ef856a832656ff69f72783f33f55acddccf4b6402798a5ad9dfcbf3658591",
+      "original_text": "陈氏小传：少孤，力学，中年掌档，活人无算。",
+      "matched_original": true,
+      "clause_id": "C-BIO-V1",
+      "clause_covers_fragment": true
+    },
+    {
+      "entry_no": 2,
+      "rendered_text": "【生疏·乙】临楮神驰，珍重千万。",
+      "rendered_fingerprint": "c513b083c7314e1ef88e74b0c9c785bbd51ec3aa7d28dbe892482802a4422966",
+      "original_fingerprint": "11bbe5abea705c74fc8f9b7ee7517c14ab3b132d73a99430e04cb4bb2faaf622",
+      "original_text": "家书摘句：临楮神驰，千万珍重。",
+      "matched_original": true,
+      "clause_id": "C-LET-STRICT",
+      "clause_covers_fragment": true
+    }
+  ]
+}
